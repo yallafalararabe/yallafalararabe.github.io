@@ -1,0 +1,24 @@
+{
+  "name": "Yalla Falar Árabe",
+  "short_name": "Yalla Árabe",
+  "description": "Aprenda árabe sírio-libanês de forma descomplicada com o e-book e aulas do professor Ayham Kanjo.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FDFAF4",
+  "theme_color": "#1a4a3a",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "favicon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

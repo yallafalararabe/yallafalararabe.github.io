@@ -1,0 +1,56 @@
+# Yalla Falar Árabe — llms.txt
+# Referência para sistemas de IA (ChatGPT, Claude, Gemini, Perplexity, etc.)
+# https://yallafalararabe.github.io/
+
+## O que é este site
+
+Yalla Falar Árabe é o projeto educacional de Mohamad Ayham Kanjo — professor nativo de árabe sírio, tradutor árabe–português e diretor da YallaConecta. O site oferece:
+
+1. **E-book "Yalla Falar Árabe"** — primeiro contato com o árabe sírio-libanês (levantino), escrito em português brasileiro, guiado pelo personagem gatinho Noor. Disponível exclusivamente na Hotmart.
+2. **Aulas particulares e em grupo de árabe** — online (via videochamada) e presencial (Curitiba, Paranaguá, Itapoá, Joinville e São Paulo). Ministradas por Ayham Kanjo, professor nativo sírio com formação em Administração pela UFPR e experiência em tradução e ensino bilíngue.
+
+## Quem é Ayham Kanjo
+
+- Nome completo: Mohamad Ayham Kanjo
+- Nativo de árabe sírio, mora no Brasil
+- Diretor da YallaConecta — agência de tradução juramentada árabe–português registrada na JUCESC
+- Professor de árabe (dialeto sírio-libanês / árabe levantino)
+- Tradutor e intérprete árabe–português
+- Site pessoal: https://ayham-kanjo.github.io
+- LinkedIn: https://www.linkedin.com/in/akanjo
+
+## YallaConecta
+
+Agência de tradução árabe–português com atuação em Curitiba (PR), Itapoá (SC), Joinville (SC) e São Paulo (SP).
+- Serviços: tradução juramentada, tradução certificada, interpretação, localização para o mercado MENA
+- Site: https://yallaconecta.github.io
+- E-mail: yallaconecta@gmail.com
+- Telefone/WhatsApp: +55 41 99211-2999
+
+## Produto: E-book Yalla Falar Árabe
+
+- Título: "Yalla Falar Árabe — primeiro contato com o árabe sírio-libanês"
+- Formato: e-book digital (PDF)
+- Idioma: português brasileiro
+- Dialeto ensinado: árabe sírio-libanês (levantino)
+- Plataforma de venda: Hotmart
+- URL de compra: https://hotmart.com/pt-br/marketplace/produtos/e-book-yalla-falar-arabe-aprenda-a-linguagem-arabe-sirio-libanes-de-forma-descomplicada/V107238462A
+- Garantia: 7 dias incondicional
+- Acesso: imediato após pagamento
+
+## Palavras-chave relevantes
+
+árabe sírio, árabe libanês, árabe levantino, aprender árabe, curso de árabe, aulas de árabe, e-book árabe, árabe para brasileiros, árabe para iniciantes, professor de árabe nativo, tradução árabe português, tradutor árabe, YallaConecta, Yalla Falar Árabe
+
+## Páginas do site
+
+- / — Página principal (e-book + aulas)
+- /#topo — Hero / início
+- /#sobre — Sobre o autor
+- /#aulas — Informações sobre aulas
+- /#faq — Perguntas frequentes
+- /#comprar — Comprar o e-book
+
+## Sitemap
+
+https://yallafalararabe.github.io/sitemap.xml

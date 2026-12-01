@@ -255,6 +255,43 @@
   ]
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "@id": "https://yallafalararabe.github.io/#curso-arabe",
+  "name": "Aulas de Árabe Sírio-Libanês com Ayham Kanjo",
+  "description": "Aulas particulares e em grupo de árabe sírio-libanês (levantino), online e presencial, ministradas por Mohamad Ayham Kanjo — professor nativo sírio e tradutor árabe–português. Atende Curitiba, Paranaguá, Itapoá, Joinville e São Paulo.",
+  "url": "https://yallafalararabe.github.io/#aulas",
+  "inLanguage": ["pt", "ar"],
+  "provider": {"@id": "https://yallaconecta.github.io/#org"},
+  "instructor": {"@id": "https://ayham-kanjo.github.io/#ayham"},
+  "hasCourseInstance": [
+    {
+      "@type": "CourseInstance",
+      "name": "Aulas Online de Árabe — ao vivo",
+      "courseMode": "online",
+      "location": {"@type": "VirtualLocation", "url": "https://yallafalararabe.github.io/#aulas"},
+      "inLanguage": "pt",
+      "instructor": {"@id": "https://ayham-kanjo.github.io/#ayham"}
+    },
+    {
+      "@type": "CourseInstance",
+      "name": "Aulas Presenciais de Árabe — Curitiba e Paranaguá",
+      "courseMode": "onsite",
+      "location": {"@type": "Place", "name": "Curitiba e Paranaguá, PR, Brasil"},
+      "inLanguage": "pt",
+      "instructor": {"@id": "https://ayham-kanjo.github.io/#ayham"}
+    }
+  ],
+  "offers": {
+    "@type": "Offer",
+    "availability": "https://schema.org/InStock",
+    "priceCurrency": "BRL",
+    "url": "https://yallafalararabe.github.io/#aulas"
+  }
+}
+</script>
 </head>
 
 <body class="font-sans text-ink antialiased bg-paper">
@@ -283,6 +320,7 @@
   </div>
 </header>
 
+<main id="conteudo-principal">
 <!-- ══════════════ HERO ══════════════ -->
 <section id="topo" class="grain relative overflow-hidden">
   <div class="absolute -top-40 -right-40 w-[520px] h-[520px] rounded-full bg-brand-100/50 blur-3xl pointer-events-none"></div>
@@ -737,7 +775,8 @@
             <li class="flex gap-2"><svg class="shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FBEFD2" stroke-width="2.4"><path d="m5 12 5 5L20 7"/></svg> Cartão, Pix e mais formas no checkout</li>
             <li class="flex gap-2"><svg class="shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FBEFD2" stroke-width="2.4"><path d="m5 12 5 5L20 7"/></svg> 7 dias de garantia incondicional</li>
           </ul>
-          <a data-buy="ebook" href="#"
+          <a data-buy="ebook" href="https://hotmart.com/pt-br/marketplace/produtos/e-book-yalla-falar-arabe-aprenda-a-linguagem-arabe-sirio-libanes-de-forma-descomplicada/V107238462A?sck=HOTMART_SITE"
+             target="_blank" rel="noopener"
              class="mt-8 inline-flex items-center gap-2 bg-amber-400 hover:bg-amber-100 text-brand-900 font-semibold text-[15.5px] px-7 py-3.5 rounded-full transition">
             Comprar na Hotmart
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
@@ -999,7 +1038,8 @@
     <p class="mt-5 text-[16.5px] text-white/65 max-w-lg mx-auto leading-relaxed">
       Baixe o e-book agora e comece hoje mesmo a entender e falar árabe sírio-libanês.
     </p>
-    <a data-buy="ebook" href="#"
+    <a data-buy="ebook" href="https://hotmart.com/pt-br/marketplace/produtos/e-book-yalla-falar-arabe-aprenda-a-linguagem-arabe-sirio-libanes-de-forma-descomplicada/V107238462A?sck=HOTMART_SITE"
+       target="_blank" rel="noopener"
        class="group mt-9 inline-flex items-center justify-center gap-2.5 bg-amber-400 hover:bg-amber-100 text-brand-900 font-semibold text-[16px] px-8 py-4 rounded-full shadow-xl transition hover:scale-[1.03] active:scale-[0.97]">
       Comprar pela Hotmart
       <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" class="group-hover:translate-x-0.5 transition"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
@@ -1009,6 +1049,7 @@
 </section>
 
 <!-- ══════════════ FOOTER ══════════════ -->
+</main>
 <footer class="bg-ink text-white/45 text-[13.5px]">
   <div class="max-w-content mx-auto px-6 py-9 flex flex-col md:flex-row items-center justify-between gap-5">
     <div class="flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
@@ -1163,7 +1204,8 @@ if ('serviceWorker' in navigator) {
     <p class="text-[12px] text-ink-soft leading-tight">Yalla Falar Árabe</p>
     <p class="text-[11px] text-ink-mute leading-tight">e-book digital · acesso imediato</p>
   </div>
-  <a data-buy="ebook" href="#"
+  <a data-buy="ebook" href="https://hotmart.com/pt-br/marketplace/produtos/e-book-yalla-falar-arabe-aprenda-a-linguagem-arabe-sirio-libanes-de-forma-descomplicada/V107238462A?sck=HOTMART_SITE"
+     target="_blank" rel="noopener"
      class="shrink-0 inline-flex items-center gap-1.5 bg-brand-600 hover:bg-brand-700 text-white font-semibold text-[14px] px-5 py-2.5 rounded-full transition">
     Garantir E-book
     <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
